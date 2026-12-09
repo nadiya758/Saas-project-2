@@ -68,8 +68,6 @@ The project explores the following workflow:
 
 A video demonstration of the project will be added here.
 
-<!-- Add your project demo video or screenshots here -->
-
 ## 📚 What I'm Learning
 
 Through this project, I'm developing practical knowledge of:
